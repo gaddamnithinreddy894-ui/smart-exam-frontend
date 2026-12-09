@@ -3,7 +3,7 @@ import Navbar from "../components/Navbar"
 
 function HallTicket() {
     const darkMode =
-  localStorage.getItem("darkMode") === "true"
+  localStorage.getItem("studentDarkMode") === "true"
                     
     
 

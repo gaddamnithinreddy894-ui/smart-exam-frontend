@@ -1,10 +1,11 @@
 
 import { BrowserRouter, Routes, Route } from "react-router-dom"
+import LandingPage from "../pages/LandingPage"
 import MySeating from "../pages/MySeating"
 import SeatLayout from "../pages/SeatLayout"
-
-
-
+import UploadResult from "../pages/UploadResult";
+import ManageResults from "../pages/ManageResults";
+import ResultLinks from "../pages/ResultLinks";
 
 import Login from "../pages/Login"
 
@@ -12,19 +13,20 @@ import Register from "../pages/Register"
 import Dashboard from "../pages/Dashboard"
 import Profile from "../pages/Profile"
 import AdminDashboard from "../pages/AdminDashboard"
-
+import ResultSheet from "../pages/ResultSheet";
 import ManageRooms from "../pages/ManageRooms"
 import StudentExamSchedule from "../pages/StudentExamSchedule"
-
+import GeneratedLink from "../pages/GeneratedLink";
 import StudentSchedulePreview from "../pages/StudentSchedulePreview"
-
+import StudentResults from "../pages/StudentResults";
 import ManageHallTicket from "../pages/ManageHallTicket"
 import SavedHallTickets from "../pages/SavedHallTickets"
 import StudentHallTicket from "../pages/StudentHallTicket"
+import StudentResultLinks from "../pages/StudentResultLinks";
 
 import StudentHallTicketPreview from "../pages/StudentHallTicketPreview"
-
-
+import HallTicketSearch from "../pages/HallTicketSearch";
+import StudentMarks from "../pages/StudentMarks";
 
 import SeatingAllocation from "../pages/SeatingAllocation"
 import GenerateSchedule from "../pages/GenerateSchedule"
@@ -45,15 +47,24 @@ function AppRoutes() {
 
       <Routes>
 
-        {/* LOGIN */}
+        {/* LANDING & LOGIN */}
 
         <Route
 
           path="/"
 
+          element={<LandingPage />}
+
+        />
+
+        <Route
+
+          path="/login"
+
           element={<Login />}
 
         />
+
         <Route
 
     path="/student-exam-schedule"
@@ -61,7 +72,34 @@ function AppRoutes() {
     element={<StudentExamSchedule />}
 
 />
-
+<Route
+  path="/hallticket-search"
+  element={<HallTicketSearch />}
+/>
+<Route
+  path="/student-marks"
+  element={<StudentMarks />}
+/>
+<Route
+  path="/student-results"
+  element={<StudentResults />}
+/>
+<Route
+  path="/student-results"
+  element={<StudentResults />}
+/>
+<Route
+  path="/generated-link"
+  element={<GeneratedLink />}
+/>
+<Route
+  path="/upload-result"
+  element={<UploadResult />}
+/>
+<Route
+  path="/result-links"
+  element={<ResultLinks />}
+/>
 
 <Route
 
@@ -71,8 +109,20 @@ function AppRoutes() {
 
 />
 <Route
+  path="/result-sheet"
+  element={<ResultSheet />}
+/>
+<Route
   path="/student-attendance"
   element={<StudentAttendance />}
+/>
+<Route
+  path="/student-result-links"
+  element={<StudentResultLinks />}
+/>
+<Route
+  path="/manage-results"
+  element={<ManageResults />}
 />
 <Route
 

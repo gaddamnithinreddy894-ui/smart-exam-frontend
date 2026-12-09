@@ -1,5 +1,6 @@
 
 import { Link } from "react-router-dom"
+import { useNavigate } from "react-router-dom";
 
 import logo from "../assets/images/smartlogo.jpg.png"
 import { FaClipboardCheck } from "react-icons/fa"
@@ -18,10 +19,14 @@ import {
 } from "react-icons/fa"
 
 function AdminSidebar() {
+const navigate = useNavigate();
+const darkMode = localStorage.getItem("adminDarkMode") === "true";
 
   return (
 
-    <div className="w-[260px] min-h-screen bg-blue-900 text-white p-5 flex flex-col justify-between">
+    <div className={`w-[260px] min-h-screen text-white p-5 flex flex-col justify-between transition-all duration-300 ${
+      darkMode ? "bg-gray-900 border-r border-gray-800" : "bg-blue-900"
+    }`}>
 
       <div>
 
@@ -129,6 +134,12 @@ function AdminSidebar() {
 
   Attendance
 </Link>
+<div
+  onClick={() => navigate("/manage-results")}
+  className=" rounded-lg"
+>
+  📄 Results
+</div>
 
           {/* MANAGE HALL TICKET */}
 

@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom"
 import axios from "axios"
 function MySeating() {
 const darkMode =
-  localStorage.getItem("darkMode") === "true"
+  localStorage.getItem("studentDarkMode") === "true"
   const [hallTicket, setHallTicket] = useState("")
   const [branch, setBranch] = useState("")
   const navigate = useNavigate()

@@ -9,7 +9,7 @@ import Sidebar from "../components/Sidebar"
 function StudentAttendance() {
 
   const darkMode =
-    localStorage.getItem("darkMode") === "true"
+    localStorage.getItem("studentDarkMode") === "true"
 
 
     const [hallTicket, setHallTicket] = useState("")

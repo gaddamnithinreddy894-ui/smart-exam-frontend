@@ -11,7 +11,7 @@ import {
 
 function Dashboard() {
     const darkMode =
-  localStorage.getItem("darkMode") === "true"
+  localStorage.getItem("studentDarkMode") === "true"
 
     const navigate = useNavigate()
 

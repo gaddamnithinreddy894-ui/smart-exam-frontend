@@ -10,7 +10,7 @@ import "react-calendar-heatmap/dist/styles.css"
 
 import { getActivity } from "../services/api"
 const darkMode =
-  localStorage.getItem("darkMode") === "true"
+  localStorage.getItem("studentDarkMode") === "true"
 
 function Profile() {
 

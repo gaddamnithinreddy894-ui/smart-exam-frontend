@@ -62,7 +62,9 @@ if (response.data.role === "admin") {
 
       console.log(error)
 
-      alert("Login Failed")
+      const errorMsg = error.response?.data?.detail || error.response?.data?.message || "Login Failed"
+
+      alert(errorMsg)
 
     }
 
@@ -123,7 +125,7 @@ if (response.data.role === "admin") {
                   onChange={handleChange}
                   autoComplete="off"
                   placeholder="Enter Email"
-                  className="w-full outline-none text-lg"
+                  className="w-full outline-none text-lg font-semibold text-gray-800 placeholder:text-gray-700 placeholder:font-semibold placeholder:opacity-100"
                 />
 
               </div>
@@ -141,7 +143,7 @@ if (response.data.role === "admin") {
                   onChange={handleChange}
                   autoComplete="new-password"
                   placeholder="Enter Password"
-                  className="w-full outline-none text-lg"
+                  className="w-full outline-none text-lg font-semibold text-gray-800 placeholder:text-gray-700 placeholder:font-semibold placeholder:opacity-100"
                 />
 
               </div>

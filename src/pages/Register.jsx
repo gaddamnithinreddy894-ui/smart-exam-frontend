@@ -171,7 +171,8 @@ const handleGoogleRegister = async () => {
       }, 1500)
     } catch (error) {
       console.log(error)
-      setMessage("Registration Failed")
+      const errorMsg = error.response?.data?.detail || error.response?.data?.message || "Registration Failed"
+      setMessage(errorMsg)
       setMessageType("error")
     }
   }
@@ -191,7 +192,7 @@ const handleGoogleRegister = async () => {
             placeholder="Student Name"
             value={formData.name}
             onChange={handleChange}
-            className="w-full border border-gray-300 p-2 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full border border-gray-300 p-2 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 font-semibold text-gray-800 placeholder:text-gray-700 placeholder:font-semibold placeholder:opacity-100"
           />
 
           <input
@@ -200,7 +201,7 @@ const handleGoogleRegister = async () => {
             placeholder="Email Address"
             value={formData.email}
             onChange={handleChange}
-            className="w-full border border-gray-300 p-2 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full border border-gray-300 p-2 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 font-semibold text-gray-800 placeholder:text-gray-700 placeholder:font-semibold placeholder:opacity-100"
           />
 
           <button
@@ -221,7 +222,7 @@ const handleGoogleRegister = async () => {
             placeholder="Enter OTP"
             value={otp}
             onChange={(e) => setOtp(e.target.value)}
-            className="w-full border border-gray-300 p-2   rounded-xl focus:outline-none focus:ring-2 focus:ring-orange-500"
+            className="w-full border border-gray-300 p-2 rounded-xl focus:outline-none focus:ring-2 focus:ring-orange-500 font-semibold text-gray-800 placeholder:text-gray-700 placeholder:font-semibold placeholder:opacity-100"
           />
 
           <div className="flex justify-center">
@@ -246,7 +247,7 @@ const handleGoogleRegister = async () => {
             placeholder="Password"
             value={formData.password}
             onChange={handleChange}
-            className="w-full border border-gray-300 p-2 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full border border-gray-300 p-2 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 font-semibold text-gray-800 placeholder:text-gray-700 placeholder:font-semibold placeholder:opacity-100"
           />
 
           <input
@@ -255,7 +256,7 @@ const handleGoogleRegister = async () => {
             placeholder="Confirm Password"
             value={formData.confirmPassword}
             onChange={handleChange}
-            className="w-full border border-gray-300 p-2 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full border border-gray-300 p-2 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 font-semibold text-gray-800 placeholder:text-gray-700 placeholder:font-semibold placeholder:opacity-100"
           />
 
           <button

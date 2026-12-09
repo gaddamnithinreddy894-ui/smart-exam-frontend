@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom"
-
+import { FaFileAlt } from "react-icons/fa";
 import { useState } from "react"
-
+import { useNavigate } from "react-router-dom";
 import {
   FaTachometerAlt,
   FaChair,
@@ -16,8 +16,11 @@ import {
 
 
 function Sidebar() {
+   const navigate =
+    useNavigate();
+
   const darkMode =
-  localStorage.getItem("darkMode") === "true"
+  localStorage.getItem("studentDarkMode") === "true"
 
   const [isOpen, setIsOpen] = useState(false)
 
@@ -96,6 +99,27 @@ function Sidebar() {
 
           {isOpen && <span>Attendance</span>}
         </Link>
+        <li
+  onClick={() =>
+    navigate("/student-results")
+  }
+  className="
+    flex
+    items-center
+    gap-2
+    p-0
+    rounded-xl
+    cursor-pointer
+    
+    text-white
+  "
+>
+  <FaFileAlt />
+
+  <span>
+    Results
+  </span>
+</li>
 
 
         <Link
